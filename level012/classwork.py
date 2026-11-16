@@ -1,0 +1,6 @@
+num1=int(input("enter number"))
+num2=int(input("enter number"))
+num3=int(input("enter number"))
+num4=int(input("enter number"))
+num5=(num1+num2+num3+num4)
+print(num5/4)
