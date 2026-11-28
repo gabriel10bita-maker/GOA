@@ -4,3 +4,4 @@
 #  გამოიყენე and.
 age=int(input("enter age"))
 hight=int(input("enter hight"))
+print(age>16 and hight>170)

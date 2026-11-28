@@ -2,4 +2,4 @@
 #  შეამოწმე, არის თუ არა ასაკი 13-დან 19-ის ჩათვლით.
 #  დაბეჭდე შედეგი.
 age=int(input("enter age"))
-print(age>13 and age<19)
+print(age>13 and age<=19)

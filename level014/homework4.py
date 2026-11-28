@@ -4,4 +4,4 @@
 #  გამოიყენე and
 num=int(input("enter num"))
 num2=int(input("enter num"))
-print(num and num2)
+print(num>0 and num2>0)

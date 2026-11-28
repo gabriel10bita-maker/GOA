@@ -3,4 +3,4 @@
 #  შეამოწმე, არის თუ არა ფასი 100-ზე მეტი და 500-ზე ნაკლები.
 #  გამოიყენე and.
 price=float(input("enter price"))
-print(price>100 and price>500)
+print(price>100 and price<500)
